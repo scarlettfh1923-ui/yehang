@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- API 31+：默认 4×3，可拉到 4×4（maxResize 给宽松上限，dp 随网格变，
+     卡太死会在大网格上连 4×4 都拉不到；渲染本身任意尺寸都重排）。 -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp"
+    android:minHeight="180dp"
+    android:minResizeWidth="250dp"
+    android:minResizeHeight="180dp"
+    android:maxResizeWidth="480dp"
+    android:maxResizeHeight="560dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="3"
+    android:description="@string/yehang_widget_description"
+    android:updatePeriodMillis="0"
+    android:initialLayout="@layout/yehang_widget"
+    android:previewImage="@drawable/yehang_widget_preview"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen" />

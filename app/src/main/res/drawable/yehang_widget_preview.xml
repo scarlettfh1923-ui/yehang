@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 小部件选择器预览：一张册页的骨架（蓝书脊、藤黄细线与标签、纸面字行、脚线），
+     矢量图无字，真样子以位图为准。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="344dp"
+    android:height="314dp"
+    android:viewportWidth="344"
+    android:viewportHeight="314">
+    <path android:fillColor="#faf8f2"
+        android:pathData="M20,0 L324,0 A20,20 0 0,1 344,20 L344,294 A20,20 0 0,1 324,314 L20,314 A20,20 0 0,1 0,294 L0,20 A20,20 0 0,1 20,0 Z" />
+    <path android:fillColor="#1e3a8a"
+        android:pathData="M20,0 L36,0 L36,314 L20,314 A20,20 0 0,1 0,294 L0,20 A20,20 0 0,1 20,0 Z" />
+    <path android:fillColor="#f5b800" android:pathData="M32,70 L36,70 L36,314 L32,314 Z" />
+    <path android:fillColor="#faf8f2" android:pathData="M11,20 L21,20 L21,30 L11,30 Z M11,40 L21,40 L21,50 L11,50 Z M11,60 L21,60 L21,70 L11,70 Z" />
+    <path android:fillColor="#1e3a8a" android:pathData="M54,19 L128,19 L128,27 L54,27 Z" />
+    <path android:fillColor="#f5b800" android:pathData="M140,15 L184,15 L184,34 L140,34 Z" />
+    <path android:fillColor="#1c1c19" android:pathData="M54,46 L150,46 L150,68 L54,68 Z" />
+    <path android:fillColor="#1e3a8a" android:pathData="M54,82 L92,82 L92,86.5 L54,86.5 Z" />
+    <path android:fillColor="#c9c4b6" android:pathData="M54,106 L328,106 L328,114 L54,114 Z M54,137 L328,137 L328,145 L54,145 Z M54,168 L328,168 L328,176 L54,176 Z M54,199 L328,199 L328,207 L54,207 Z M54,230 L190,230 L190,238 L54,238 Z" />
+    <path android:fillColor="#ddd9cc" android:pathData="M52,262 L330,262 L330,263 L52,263 Z" />
+    <path android:fillColor="#85857b" android:pathData="M58,282 L112,282 L112,289 L58,289 Z" />
+    <path android:fillColor="#f5b800" android:pathData="M252,283 L261,283 L261,292 L252,292 Z" />
+    <path android:fillColor="#1c1c19" android:pathData="M269,281 L322,281 L322,290 L269,290 Z M269,304.5 L328,304.5 L328,307 L269,307 Z" />
+</vector>

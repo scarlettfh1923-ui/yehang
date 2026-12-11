@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 整页位图 + 真控件热区。视觉字只在位图里；按钮透明、无文字，
+     按压态由 selector 给一层灰，contentDescription 由 Provider 按状态设。
+     动作带权重 30/18/52：344dp 时上一则/喜欢/下一则热区约 92/55/160dp，
+     都不小于设计稿实测的 78/52/118，且随实际宽度伸缩不重叠；
+     WidgetRenderer 的心形中心按同一权重算（书脊 + 0.39 × 纸面宽）。 -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/yehang_widget_bg">
+
+    <ImageView
+        android:id="@+id/widget_page"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:importantForAccessibility="no" />
+
+    <!-- 正文（含书脊外纸面）：进 App 这一则。书脊不可点。 -->
+    <Button
+        android:id="@+id/widget_body"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="36dp"
+        android:layout_marginBottom="52dp"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:padding="0dp"
+        android:text=""
+        android:background="@drawable/yehang_widget_press" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_gravity="bottom"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="36dp"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no" />
+
+        <Button
+            android:id="@+id/widget_prev"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="30"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"
+            android:text=""
+            android:background="@drawable/yehang_widget_press" />
+
+        <Button
+            android:id="@+id/widget_like"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="18"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"
+            android:text=""
+            android:background="@drawable/yehang_widget_press" />
+
+        <Button
+            android:id="@+id/widget_next"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="52"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"
+            android:text=""
+            android:background="@drawable/yehang_widget_press" />
+    </LinearLayout>
+</FrameLayout>

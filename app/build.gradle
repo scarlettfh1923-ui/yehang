@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.yehang.reader'
+    compileSdk 35
+    defaultConfig { applicationId 'com.yehang.reader'; minSdk 26; targetSdk 35; versionCode 6; versionName '1.2' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+    // 唯一第三方依赖，只为 FileProvider（分享图 content://）。
+    // 1.15.0 是与 compileSdk 35 同代的稳定版：它声明最低 compileSdk 35，
+    // 正好等于本工程；minSdk 26 在其支持范围内，AGP 8.7.3 / Java 17 同代。
+    // 不追更新版：FileProvider 接口多年未变，新版只会多带 AGP/compileSdk 要求待验。
+    implementation 'androidx.core:core:1.15.0'
+}

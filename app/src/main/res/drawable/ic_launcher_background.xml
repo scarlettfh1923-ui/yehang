@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 纸色满幅延伸到 108dp 四边：视差/遮罩外圈永远是纸，不露透明边。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FAF8F2" android:pathData="M0,0h108v108h-108z"/>
+</vector>

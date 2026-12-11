@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- API 26..30 冷启动窗背景：应用纸色（与首帧 windowBackground 同色，不闪色）
+     + 居中三书脊。前景矢量画布放到 216dp，主体实高约 102dp。
+     纯静态层叠，无动画、不延时；API 31+ 不用这张（见 values-v31）。 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#F5F1E8"/>
+        </shape>
+    </item>
+    <item android:width="216dp" android:height="216dp"
+        android:gravity="center"
+        android:drawable="@drawable/ic_launcher_foreground"/>
+</layer-list>

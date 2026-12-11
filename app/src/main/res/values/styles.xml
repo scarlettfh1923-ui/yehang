@@ -1,0 +1,19 @@
+<resources>
+    <!-- 系统栏透明、内容延伸到栏下：栏色不在主题里写死纸色，
+         显隐与图标明暗由 MainActivity 按 API 级别统一管（此处 light 两项
+         只作首帧初值，与代码里的设置一致）。
+         公共项放 BaseAppTheme，AppTheme 只管冷启动窗背景：
+         values（API 26..30）用纸色 + 居中三书脊的 splash_background，
+         values-v31 换回纯纸色并交给系统启动画面，避免两张图叠着跳。 -->
+    <style name="BaseAppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="AppTheme" parent="@style/BaseAppTheme">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+    </style>
+</resources>

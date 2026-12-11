@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- minSdk 26 兼容写法：250×180 是 4×3 格的官方下限（70n-30），写大了会被算成 5 格；
+     实际 dp 由桌面网格给，渲染按 AppWidgetManager 的实际尺寸重排。
+     无定时刷新。API 31+ 的 targetCell/maxResize/description 在 xml-v31 同名文件。 -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp"
+    android:minHeight="180dp"
+    android:minResizeWidth="250dp"
+    android:minResizeHeight="180dp"
+    android:updatePeriodMillis="0"
+    android:initialLayout="@layout/yehang_widget"
+    android:previewImage="@drawable/yehang_widget_preview"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen" />

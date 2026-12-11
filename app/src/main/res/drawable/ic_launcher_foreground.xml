@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 夜航「甲 · 三书脊」前景。母版 design/icon/a-sanshuji.svg 是 1024 可见构图，
+     不是 108dp 前景原样：整幅构图等比缩到 64dp、居中落在 22..86dp
+     （66dp 安全区 21..87 之内，可见视口 18..90），背景层另行满幅延伸。
+     主体外框 x 31.125..75.375 / y 28.625..79.375；距中心 (54,54) 最远的
+     左下角 34.16dp，圆形遮罩半径 36dp，留 1.84dp 余量，圆/方圆/水滴都不切主体。
+     九个矩形逐个由母版坐标换算（22 + 母版值/16），颜色、叠放次序未改。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#1E3A8A" android:pathData="M31.125,31.875h13.25v47.5h-13.25z"/>
+    <path android:fillColor="#F5B800" android:pathData="M31.125,72.25h13.25v7.125h-13.25z"/>
+    <path android:fillColor="#0B4A38" android:pathData="M46.625,28.625h13.25v50.75h-13.25z"/>
+    <path android:fillColor="#CF2F16" android:pathData="M46.625,72.25h13.25v7.125h-13.25z"/>
+    <path android:fillColor="#471A5E" android:pathData="M62.125,35.125h13.25v44.25h-13.25z"/>
+    <path android:fillColor="#14B39A" android:pathData="M62.125,72.25h13.25v7.125h-13.25z"/>
+    <path android:fillColor="#FAF8F2" android:pathData="M36.875,36.875h1.75v17.875h-1.75z"/>
+    <path android:fillColor="#FAF8F2" android:pathData="M52.375,33.875h1.75v21.625h-1.75z"/>
+    <path android:fillColor="#FAF8F2" android:pathData="M67.875,40h1.75v15.375h-1.75z"/>
+</vector>

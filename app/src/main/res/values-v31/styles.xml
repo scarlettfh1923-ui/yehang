@@ -1,0 +1,12 @@
+<resources>
+    <!-- API 31+ 系统冷启动画面：应用纸色满幅 + 三书脊前景矢量，静态、无动画时长，
+         不加图标底色（前景透明，纸色直接透出来，不出现一个圆贴在纸上）。
+         系统把图标画布放大并按中央 2/3 圆裁切：对应 108dp 画布里半径 36dp 的圆，
+         主体最远角 34.16dp，不被裁。windowBackground 同色纯纸，启动画面退场不闪、
+         也不与旧版居中图叠影。 -->
+    <style name="AppTheme" parent="@style/BaseAppTheme">
+        <item name="android:windowBackground">#F5F1E8</item>
+        <item name="android:windowSplashScreenBackground">#F5F1E8</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+    </style>
+</resources>

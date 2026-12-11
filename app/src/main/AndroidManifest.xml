@@ -1,0 +1,44 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <!-- enableOnBackInvokedCallback: API 33+ 把按钮与边缘手势返回都交给
+         框架 OnBackInvokedCallback（MainActivity 注册）；旧系统忽略此属性，
+         返回仍走 onBackPressed()。 -->
+    <application android:label="夜航" android:theme="@style/AppTheme"
+        android:allowBackup="false" android:usesCleartextTraffic="false"
+        android:enableOnBackInvokedCallback="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round">
+        <activity android:name=".MainActivity" android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <!-- 分享图 FileProvider：不导出，只靠 Intent 临时读授权；
+             路径白名单在 res/xml/file_paths.xml，只暴露 cacheDir/share/。
+             authorities 必须与 MainActivity 的 getPackageName()+".fileprovider" 一致。 -->
+        <provider android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths"/>
+        </provider>
+        <!-- 桌面小部件：系统广播与本应用 PendingIntent 都能到，不必导出。
+             无定时刷新（见 res/xml/yehang_widget_info.xml）。 -->
+        <receiver android:name=".YehangWidgetProvider"
+            android:label="@string/yehang_widget_name"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider"
+                android:resource="@xml/yehang_widget_info" />
+        </receiver>
+    </application>
+</manifest>

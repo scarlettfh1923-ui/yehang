@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 只暴露分享临时目录 cacheDir/share/，缓存其余部分与私有文件一律不给。 -->
+<paths>
+    <cache-path name="share" path="share/"/>
+</paths>
